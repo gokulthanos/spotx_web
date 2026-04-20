@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpotX | Track Every Bus. Travel Smart.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <nav class="navbar fade-up" style="--delay: 0.1s">
+        <div class="logo">SpotX</div>
+        <div class="nav-links">
+            <a href="#how-it-works">How it works</a>
+            <a href="#features">Features</a>
+            <a href="#e-ticket">E-Ticket</a>
+            <a href="#reviews">Reviews</a>
+        </div>
+        <button class="btn btn-primary" onclick="sendPrompt('book_now')">Book Now</button>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="tagline fade-up" style="--delay: 0.2s">
+            <span class="pulsing-dot"></span>
+            Track Every Bus. Travel Smart.
+        </div>
+        <h1 class="fade-up" style="--delay: 0.3s">Book Your Bus. <br><span class="text-gradient">Ride Smarter.</span></h1>
+        <div class="hero-buttons fade-up" style="--delay: 0.4s">
+            <button class="btn btn-primary" onclick="sendPrompt('book_seat')">Book a Seat</button>
+            <button class="btn btn-outline" onclick="sendPrompt('explore_routes')">Explore Routes</button>
+        </div>
+        <div class="stats fade-up" style="--delay: 0.5s">
+            <div class="stat-item">
+                <h3>120+</h3>
+                <p>Routes</p>
+            </div>
+            <div class="stat-item">
+                <h3>50K+</h3>
+                <p>Rides</p>
+            </div>
+            <div class="stat-item">
+                <h3>4.9★</h3>
+                <p>Rating</p>
+            </div>
+            <div class="stat-item">
+                <h3>Zero</h3>
+                <p>Paper</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="marquee-scroller">
+        <div class="marquee-content">
+            <!-- Repeated twice for infinite effect -->
+            <span>E-Ticket Booking</span> &bull; <span>Live Bus Tracking</span> &bull; <span>Local Routes</span> &bull; <span>Instant QR Code</span> &bull; <span>Cashless Travel</span> &bull; <span>Seat Selection</span> &bull; <span>Smart Scheduling</span> &bull;
+            <span>E-Ticket Booking</span> &bull; <span>Live Bus Tracking</span> &bull; <span>Local Routes</span> &bull; <span>Instant QR Code</span> &bull; <span>Cashless Travel</span> &bull; <span>Seat Selection</span> &bull; <span>Smart Scheduling</span> &bull;
+            <span>E-Ticket Booking</span> &bull; <span>Live Bus Tracking</span> &bull; <span>Local Routes</span> &bull; <span>Instant QR Code</span> &bull; <span>Cashless Travel</span> &bull; <span>Seat Selection</span> &bull; <span>Smart Scheduling</span> &bull;
+        </div>
+    </div>
+
+    <section id="how-it-works" class="how-it-works">
+        <h2 class="fade-up">How It Works</h2>
+        <div class="steps-grid">
+            <div class="step-card fade-up">
+                <div class="ghost-number">1</div>
+                <h3>Search Route</h3>
+                <p>Find your local bus stops instantly with real-time ETA.</p>
+            </div>
+            <div class="step-card fade-up">
+                <div class="ghost-number">2</div>
+                <h3>Choose Seat</h3>
+                <p>Select your favorite window or aisle seat right from the app.</p>
+            </div>
+            <div class="step-card fade-up">
+                <div class="ghost-number">3</div>
+                <h3>Pay & Get E-Ticket</h3>
+                <p>Secure cashless payments resulting in an instant QR code.</p>
+            </div>
+            <div class="step-card fade-up">
+                <div class="ghost-number">4</div>
+                <h3>Board & Ride</h3>
+                <p>Flash your code, skip the lines, and enjoy the journey.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2 class="fade-up">Features</h2>
+        <div class="features-grid">
+            <div class="feature-card fade-up">
+                <span class="badge">Smart</span>
+                <h3>Smart Route Engine</h3>
+                <p>Optimal routing to save you time and avoid city traffic.</p>
+            </div>
+            <div class="feature-card fade-up">
+                <span class="badge">Eco</span>
+                <h3>Digital E-Ticket</h3>
+                <p>Paperless travel with instant scannable passes.</p>
+            </div>
+            <div class="feature-card fade-up">
+                <span class="badge">Live</span>
+                <h3>Real-Time Tracking</h3>
+                <p>Never miss a bus with to-the-second GPS tracking.</p>
+            </div>
+            <div class="feature-card fade-up">
+                <span class="badge">Secure</span>
+                <h3>Safe Payments</h3>
+                <p>Encrypted, fast, and multi-option checkout process.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="e-ticket" class="e-ticket-section">
+        <div class="e-ticket-content fade-up">
+            <h2>Your Digital Boarding Pass</h2>
+            <ul class="ticket-features">
+                <li><span class="check">✓</span> Instant Delivery</li>
+                <li><span class="check">✓</span> Works Offline</li>
+                <li><span class="check">✓</span> Zero Paper Waste</li>
+                <li><span class="check">✓</span> Easy Reschedule</li>
+            </ul>
+        </div>
+        <div class="ticket-mockup fade-up">
+            <div class="mockup-header">SpotX E-Ticket</div>
+            <div class="mockup-route">
+                <span class="city">CHN</span>
+                <span class="arrow">→</span>
+                <span class="city">TAM</span>
+            </div>
+            <div class="mockup-meta">
+                <div>
+                    <small>Date</small>
+                    <p>Oct 24, 2026</p>
+                </div>
+                <div>
+                    <small>Time</small>
+                    <p>08:30 AM</p>
+                </div>
+                <div>
+                    <small>Seat</small>
+                    <p>12A</p>
+                </div>
+            </div>
+            <div class="qr-code">
+                <!-- Simple div grid simulating QR -->
+            </div>
+            <div class="mockup-id">ID: SPX-9382104</div>
+        </div>
+    </section>
+
+    <section id="reviews" class="testimonials">
+        <h2 class="fade-up">Commuter Love</h2>
+        <div class="reviews-grid">
+            <div class="review-card fade-up">
+                <div class="stars">★★★★★</div>
+                <p>"No more chasing loose change for buses in Chennai. Tap, board, done!"</p>
+                <div class="user">
+                    <div class="avatar avatar-1"></div>
+                    <div>
+                        <h4>Priya M.</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card fade-up">
+                <div class="stars">★★★★★</div>
+                <p>"The real-time tracking is spot on. I wait at home until my bus is 2 mins away."</p>
+                <div class="user">
+                    <div class="avatar avatar-2"></div>
+                    <div>
+                        <h4>Karthik R.</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card fade-up">
+                <div class="stars">★★★★★</div>
+                <p>"Beautiful interface and super quick booking. Truly smart travel."</p>
+                <div class="user">
+                    <div class="avatar avatar-3"></div>
+                    <div>
+                        <h4>Ananya S.</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section fade-up">
+        <h2 class="text-gradient">Ready to Travel Smart?</h2>
+        <button class="btn btn-outline" onclick="sendPrompt('download_app')">Download SpotX Free</button>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">SpotX</div>
+            <div class="footer-links">
+                <a href="#how-it-works">How it works</a>
+                <a href="#features">Features</a>
+                <a href="#e-ticket">E-Ticket</a>
+            </div>
+            <div class="socials">
+                <button aria-label="Twitter">𝕏</button>
+                <button aria-label="Instagram">In</button>
+                <button aria-label="LinkedIn">Li</button>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 SpotX Inc. All rights reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
